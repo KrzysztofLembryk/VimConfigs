@@ -58,8 +58,6 @@ ReferenceAlignment: Pointer
 # parentheses 
 SpaceBeforeParens: ControlStatements
 
-# includes 
-SortIncludes: CaseSensitive 
 
 # C++ standard 
 Standard: c++20
