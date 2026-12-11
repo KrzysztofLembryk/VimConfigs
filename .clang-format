@@ -1,0 +1,65 @@
+BasedOnStyle: "LLVM" 
+
+# Indentation
+IndentWidth: 2
+ContinuationIndentWidth: 2
+TabWidth: 2
+UseTab: Never
+
+# Class private/public 
+AccessModifierOffset: -2
+
+# Switch Statement 
+IndentCaseLabels: true 
+IndentBraces: true 
+
+# lambda formatting 
+LambdaBodyIndentation: Signature 
+
+AlignAfterOpenBracket: BlockIndent 
+
+# Templates always above function 
+AlwaysBreakTemplateDeclarations: Yes
+
+# Initializer lists formatting 
+BreakConstructorInitializers: BeforeColon
+ConstructorInitializerIndentWidth: 2
+PackConstructorInitializers: BinPack
+
+# Braces always in new line
+BreakBeforeBraces: Allman
+
+# Spaces in parentheses
+SpaceInEmptyParentheses: false
+SpaceInParentheses: true
+
+# if Statements with one cmd will have braces
+InsertBraces: true
+
+# line length
+ColumnLimit: 88
+
+# Functions and control Statements
+AllowShortFunctionOnASingleLine: Empty 
+AllowShortIfStatementsOnASingleLine: Never 
+AllowShortLoopsOnASingleLine: false 
+
+# Function args in new lines
+BinPackArguments: false 
+BinPackParameters: false 
+
+# namespace 
+NamespaceIndentation: None 
+
+# ptrs and refs 
+PointerAlignment: Right 
+ReferenceAlignment: Pointer
+
+# parentheses 
+SpaceBeforeParens: ControlStatements
+
+# includes 
+SortIncludes: CaseSensitive 
+
+# C++ standard 
+Standard: c++20
